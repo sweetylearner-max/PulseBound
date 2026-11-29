@@ -1,0 +1,116 @@
+{
+  "brand": "PULSEBOUND",
+  "tagline": "Forge the flesh. Master the pulse. Unlock your vitality.",
+  "navigation": {
+    "findings": "Vitality Matrix",
+    "explore": "The Trials",
+    "learnings": "Codex of Vitality",
+    "settings": "Settings",
+    "about": "About",
+    "mainMenu": "Main Menu",
+    "back": "Back"
+  },
+  "settings": {
+    "title": "SYSTEM SETTINGS",
+    "subtitle": "Customize your operative profile, audio, and bio-telemetry preferences",
+    "sections": {
+      "profile": "Profile",
+      "controls": "Controls",
+      "language": "Language",
+      "audio": "Audio & Volume",
+      "howToPlay": "How to Play",
+      "accessibility": "Accessibility",
+      "data": "Data & Progress"
+    },
+    "profile": {
+      "title": "Operative Profile",
+      "subtitle": "Personalize your identity across the bio-kinetic proving grounds",
+      "usernameLabel": "Operative Codename",
+      "usernamePlaceholder": "Enter your codename...",
+      "saveUsername": "Save Profile",
+      "usernameSavedToast": "Operative profile updated successfully!",
+      "avatarHeading": "Choose Your Bio-Kinetic Archetype",
+      "summaryHeading": "Operational Milestones",
+      "currentLevel": "Current Sector",
+      "badgesEarned": "Badges Earned",
+      "learningsUnlocked": "Codex Modules Unlocked",
+      "quizzesCompleted": "Mastery Trials Completed"
+    },
+    "controls": {
+      "title": "Controls & Interactions",
+      "subtitle": "Master the bio-kinetic interface and telemetry inspection",
+      "corePrinciple": "Hover inspects physiological telemetry. Clicking engages tactical decisions and trials.",
+      "hoverTitle": "Hover Telemetry",
+      "hoverDesc": "Hovering reveals biomechanical mechanics, cardiovascular impact, and physiological trade-offs.",
+      "clickTitle": "Tactical Engagement",
+      "clickDesc": "Clicking confirms mission parameters, locks in recovery protocols, and executes knowledge trials.",
+      "keyboardTitle": "Keyboard & Navigation Controls",
+      "keyboardDesc": "Full accessibility support using Tab, Enter, Space, and Escape.",
+      "demoTitle": "Interactive Telemetry Sandbox",
+      "demoSubtitle": "Hover and inspect the bio-kinetic node below to experience live feedback",
+      "specimenName": "Zone 2 Aerobic Conditioning",
+      "specimenCategory": "Cardiovascular Energy Pathway",
+      "specimenTooltip": "Builds mitochondrial density, elevates fat oxidation, and strengthens cardiac stroke volume.",
+      "drawerTitle": "Zone 2 Biomechanical Dossier",
+      "drawerDesc": "Sustained exertion at 60-70% max heart rate induces mitochondrial biogenesis without triggering central nervous system exhaustion.",
+      "drawerClose": "Close Dossier"
+    },
+    "language": {
+      "title": "Language Selection",
+      "subtitle": "Switch your preferred language across all interface elements",
+      "selectPrompt": "Choose your language",
+      "currentNotice": "The interface updates immediately across all screens and persists in local storage."
+    },
+    "audio": {
+      "title": "Audio & Volume Controls",
+      "subtitle": "Configure background soundtrack and tactical sound effects",
+      "musicHeading": "Atmospheric Soundtrack",
+      "musicVolume": "Music Volume",
+      "musicMute": "Mute Music",
+      "musicUnmute": "Unmute Music",
+      "musicPlaying": "Music is Playing",
+      "musicMuted": "Music is Muted",
+      "sfxHeading": "Tactical Sound Effects",
+      "sfxVolume": "Sound Effects Volume",
+      "sfxMute": "Mute Sound Effects",
+      "sfxUnmute": "Unmute Sound Effects",
+      "note": "Audio controls regulate the bundled local soundtrack and low-latency interaction audio."
+    },
+    "howToPlay": {
+      "title": "Operative Field Manual",
+      "subtitle": "Rules of engagement, progression mechanics, and physiological learning",
+      "badgeNotice": "This manual stays synchronized with the Trials in-game simulation."
+    },
+    "accessibility": {
+      "title": "Accessibility Options",
+      "subtitle": "Tailor animations, text sizing, and visual contrast for your comfort",
+      "reducedMotionTitle": "Reduced Motion",
+      "reducedMotionDesc": "Minimizes particle effects, pulse rotations, and telemetry sweep animations.",
+      "textSizeTitle": "Interface Text Size",
+      "textSizeDesc": "Adjust interface typography scaling for optimal legibility.",
+      "textSizeSmall": "Compact (Small)",
+      "textSizeDefault": "Standard (Default)",
+      "textSizeLarge": "Enlarged (Large)",
+      "highContrastTitle": "High Contrast Mode",
+      "highContrastDesc": "Enhances crimson border luminescence and text contrast."
+    },
+    "data": {
+      "title": "Data & Progress Management",
+      "subtitle": "Review offline storage and manage operative progression",
+      "localNotice": "PULSEBOUND stores all your mission progress, badges, and settings locally in your browser (IndexedDB & LocalStorage). Zero cloud tracking.",
+      "exportTitle": "Export Dossier",
+      "exportDesc": "Download a complete JSON snapshot of your operative milestones.",
+      "exportButton": "Export JSON",
+      "importTitle": "Import Dossier",
+      "importDesc": "Restore your operative milestones from a previously exported JSON dossier.",
+      "importButton": "Import JSON",
+      "resetTitle": "Factory Reset Progress",
+      "resetDesc": "Permanently clear all completed missions, earned badges, and custom settings.",
+      "resetButton": "Reset All Data",
+      "resetConfirmHeading": "Confirm Complete Protocol Reset",
+      "resetConfirmBody": "This will erase all completed sectors, unlocked codex modules, and earned badges. This action cannot be reversed.",
+      "resetConfirmButton": "Yes, Reset Everything",
+      "resetCancelButton": "Cancel"
+    }
+  }
+}
